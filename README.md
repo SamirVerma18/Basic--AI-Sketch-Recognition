@@ -49,8 +49,6 @@ The application is built using PyTorch and features an interactive Gradio interf
 6. Softmax converts the model outputs into probabilities.
 7. The top five predictions are displayed.
 
-**Samir Ve
-
 AI & Machine Learning Enthusiast
 
 [GitHub](https://github.com/SamirVerma18)
